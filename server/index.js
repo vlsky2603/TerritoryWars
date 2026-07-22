@@ -242,8 +242,8 @@ function gameLoop() {
 }
 
 // --- Start ---
-server.listen(config.PORT, () => {
-  console.log(`Game server running on http://localhost:${config.PORT}`);
+server.listen(config.PORT, '0.0.0.0', () => {
+  console.log(`Game server running on http://0.0.0.0:${config.PORT}`);
   console.log(`Grid: ${config.GRID_W}x${config.GRID_H} | Square: ${config.SQUARE_PX}px | Bots: ${config.BOT_COUNT}`);
   gameLoop();
 });
